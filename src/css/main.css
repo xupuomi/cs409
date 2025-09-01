@@ -1,1 +1,41 @@
 /* Your CSS here. */
+body {
+  font-family: Arial, sans-serif;
+  background-color: white;
+}
+
+.container {
+  background-color: skyblue; 
+  padding: 30px;             
+  margin: 40px auto;        
+  max-width: 700px;         
+  text-align: center;
+  color: black;
+}
+
+.container img {
+  width: 150px;
+  height: 150px;
+}
+
+.container h1 {
+  margin-top: 15px;
+  font-size: 2em;
+}
+
+.container h2 {
+  font-weight: normal;
+  font-size: 1.2em;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.container a {
+  color: navy; 
+  text-decoration: none;
+}
+
+.container a:hover {
+  text-decoration: underline;
+}
+
